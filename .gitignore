@@ -1,0 +1,13 @@
+# environment variables (do not commit secrets)
+.env
+
+# python cache files
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# generated files
+project.db
+report.html

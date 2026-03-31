@@ -4,7 +4,7 @@ A Python application that integrates multiple APIs to collect and structure loca
 
 ## Example Output
 
-![API Mashup Report](assets/report.png)
+<img src="assets/report.png" width="600">
 
 ## Overview
 

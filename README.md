@@ -1,10 +1,14 @@
-# API Business Search
+# API Data Integration Project (Python)
 
-A Python-based application that combines multiple APIs to retrieve and structure location-based business data.
+A Python application that integrates multiple APIs to collect and structure location-based business data.
+
+## Example Output
+
+![API Mashup Report](assets/report.png)
 
 ## Overview
 
-This project demonstrates how data from multiple APIs can be combined into a single workflow.
+This project combines data from multiple APIs into a single workflow.
 
 The application:
 - retrieves country data (including capital)
@@ -15,11 +19,8 @@ The application:
 
 ## Why this project
 
-This project demonstrates how to:
-- combine multiple APIs (API mashup)
-- build simple data pipelines between systems
-- transform and reuse data across services
-- structure and store external data
+The goal was to explore how APIs can be connected in practice and how data can flow between systems.  
+It focuses on building simple data pipelines and working with external data.
 
 ## Architecture
 
@@ -27,28 +28,24 @@ REST Countries API → capital → RapidAPI (business search) → SQLite → HTM
 
 ## Project structure
 
-- `main.py` — orchestrates the workflow
-- `api.py` — handles API requests and response parsing
-- `database.py` — manages data storage
+- `main.py` — coordinates the workflow
+- `api.py` — handles API requests
+- `database.py` — manages storage
 - `report.py` — generates HTML output
-- `.env.example` — example for API key setup
 
 ## Skills demonstrated
 
 - API integration
-- Data flow design
-- JSON parsing and transformation
-- Database interaction (SQLite)
+- Data pipelines
+- JSON parsing
+- SQL / SQLite
+- Basic data flow design
 - Separation of concerns
-- Basic error handling
 
 ## APIs used
 
-1. **REST Countries API**  
-   Used to retrieve country name and capital.
-
-2. **RapidAPI (Local Business Search)**  
-   Used to retrieve businesses based on location and category.
+- REST Countries API — country and capital  
+- RapidAPI (Local Business Search) — business data  
 
 ## How it works
 
@@ -56,7 +53,7 @@ REST Countries API → capital → RapidAPI (business search) → SQLite → HTM
 2. Country data is fetched from REST Countries API  
 3. The capital is extracted  
 4. The capital is used to query RapidAPI  
-5. Business data is retrieved and processed  
+5. Business data is retrieved  
 6. Data is stored in SQLite  
 7. An HTML report is generated  
 
@@ -87,4 +84,3 @@ limit = 10
 
 - `.env` is not included for security reasons  
 - Requires a RapidAPI key  
-- This project focuses on API integration and data flow

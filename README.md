@@ -84,3 +84,4 @@ limit = 10
 
 - `.env` is not included for security reasons  
 - Requires a RapidAPI key  
+- REST Countries has since retired the v3.1 API used here, so the program no longer runs as is. The screenshot shows output from March 2026.
